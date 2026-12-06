@@ -88,12 +88,11 @@ To run these queries, import the CSV into a SQLite table named `sales` using a d
 The `visualizations/` folder contains preview charts. Running the Python script generates updated charts and summary CSVs.
 
 ## Business insights
-After running the analysis, document the actual results here:
-- Highest-sales month: _Fill from your output._
-- Highest-sales region: _Fill from your output._
-- Highest-sales category: _Fill from your output._
-- Top product: _Fill from your output._
-- One recommendation supported by the data: _Explain your reasoning._
+- Highest-sales month: October 2025 — ₹1,359,736.93
+- Highest-sales region: South — ₹3,099,385.46
+- Highest-sales category: Electronics — ₹6,574,028.65
+- Top product: Headphones — ₹1,833,105.52 in net sales
+- Recommendation: Review stock levels for Electronics and Headphones, then monitor whether the pattern continues.
 
 ## Limitations and next steps
 - Synthetic data is useful for practising the workflow but cannot support claims about actual retail markets.
@@ -101,4 +100,4 @@ After running the analysis, document the actual results here:
 - Possible extensions: Power BI dashboard, customer segmentation, cohort analysis and a documented real public dataset.
 
 ## Author
-Add your name, LinkedIn profile and GitHub profile here before publishing.
+[Hanish Vadisela](https://github.com/hanishvadisela0203-dot)
